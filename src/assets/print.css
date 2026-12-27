@@ -1,0 +1,217 @@
+/* =============================================================================
+   ArquiBooks — layout de impressão / exportação em PDF
+   -----------------------------------------------------------------------------
+   Usado por: src/utils/relatorioPdf.js (botão "Exportar PDF" do Dashboard).
+   Importado em src/main.js DEPOIS de main.css, para que estas regras ganhem
+   quando houver conflito.
+
+   Índice
+     1. Classes utilitárias   (.so-impressao, .nao-imprimir, .evitar-quebra)
+     2. Página                (@page: tamanho A4, margens e numeração)
+     3. Layout do relatório   (tira menu/topo, ajusta tamanhos e cores)
+     4. Cabeçalho, seções e rodapé do relatório
+     5. Componentes           (cards, gráficos, tabela) e quebras de página
+   ========================================================================== */
+
+/* ----- 1. Classes utilitárias ---------------------------------------------- */
+
+/* Elementos que só existem no papel ficam escondidos na tela. */
+@media screen {
+  .so-impressao {
+    display: none !important;
+  }
+}
+
+/* ----- 2. Página ------------------------------------------------------------ */
+
+@page {
+  size: A4 portrait;
+  margin: 14mm 12mm 16mm;
+
+  /* Numeração "Página 1 de 2". Suportado no Chrome/Edge atuais;
+     em navegadores que não suportam, a regra é simplesmente ignorada. */
+  @bottom-right {
+    content: 'Página ' counter(page) ' de ' counter(pages);
+    font-size: 9pt;
+    color: #6b7280;
+  }
+}
+
+@media print {
+  /* ----- 3. Layout do relatório -------------------------------------------- */
+
+  /* O site usa fonte base de 20px (main.css); no papel, 13px cabe melhor no A4. */
+  html {
+    font-size: 13px;
+  }
+
+  /* Sem isto, o navegador remove cores de fundo ao imprimir:
+     barras dos gráficos, rosca e selos de status sairiam brancos. */
+  *,
+  *::before,
+  *::after {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body,
+  .app-layout {
+    background: #fff !important;
+  }
+
+  /* Menu lateral, barra de topo e tudo que for marcado como .nao-imprimir. */
+  .sidebar,
+  .sidebar-overlay,
+  .topbar,
+  .menu-toggle-btn,
+  .nao-imprimir {
+    display: none !important;
+  }
+
+  /* O layout da tela é "flex" com rolagem interna; no papel precisa ser fluxo normal,
+     senão o conteúdo é cortado na primeira página. */
+  .app-layout {
+    display: block;
+    min-height: 0;
+  }
+
+  .main-area {
+    display: block;
+  }
+
+  .page-content {
+    padding: 0;
+    overflow: visible;
+  }
+
+  /* ----- 4. Cabeçalho, seções e rodapé ------------------------------------- */
+
+  .relatorio-cabecalho {
+    display: flex !important;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid #16324f;
+  }
+
+  .relatorio-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+  }
+
+  .relatorio-titulo {
+    flex: 1;
+  }
+
+  .relatorio-titulo h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #16324f;
+  }
+
+  .relatorio-titulo p {
+    margin: 2px 0 0;
+    color: #6b7280;
+    font-size: 0.9rem;
+  }
+
+  .relatorio-meta {
+    margin: 0;
+    font-size: 0.8rem;
+    text-align: right;
+    color: #374151;
+  }
+
+  .relatorio-meta dt {
+    display: inline;
+    font-weight: 700;
+  }
+
+  .relatorio-meta dd {
+    display: inline;
+    margin: 0;
+  }
+
+  .relatorio-meta div {
+    margin-bottom: 2px;
+  }
+
+  .relatorio-secao-titulo {
+    display: block !important;
+    margin: 0 0 8px;
+    padding-left: 8px;
+    border-left: 4px solid #4c6ef5;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #16324f;
+    break-after: avoid; /* título nunca fica sozinho no fim da página */
+  }
+
+  .relatorio-nota {
+    display: block !important;
+    margin: 0 0 8px;
+    font-size: 0.8rem;
+    color: #6b7280;
+  }
+
+  .relatorio-rodape {
+    display: block !important;
+    margin-top: 16px;
+    padding-top: 6px;
+    border-top: 1px solid #d0d5dd;
+    font-size: 0.75rem;
+    text-align: center;
+    color: #6b7280;
+  }
+
+  /* ----- 5. Componentes e quebras de página -------------------------------- */
+
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  /* main.css empilha os gráficos abaixo de 900px; a largura do A4 é menor que isso,
+     então fixamos as duas colunas. */
+  .charts-grid {
+    grid-template-columns: 2fr 1fr !important;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .bar-chart {
+    height: 150px;
+  }
+
+  .stat-card,
+  .chart-card,
+  .table-card {
+    box-shadow: none;
+    border: 1px solid #e5e7eb;
+    overflow: visible;
+  }
+
+  .stat-card {
+    border-top-width: 4px;
+  }
+
+  .evitar-quebra,
+  .stat-card,
+  .chart-card,
+  tr {
+    break-inside: avoid;
+  }
+
+  /* Se a tabela passar para a página seguinte, o cabeçalho das colunas se repete. */
+  table.data-table thead {
+    display: table-header-group;
+  }
+
+  .relatorio-secao {
+    margin-bottom: 14px;
+  }
+}

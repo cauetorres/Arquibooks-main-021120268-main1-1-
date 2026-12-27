@@ -1,0 +1,148 @@
+[2026-12-07 22:41:18] PARA: Aluno Teste Atualizado 7445 <aluno7445@teste.local> | ASSUNTO: Aviso de atraso: livro "Livro de Arquitetura de Software (Edição Revisada)"
+Olá, Aluno Teste Atualizado 7445!
+
+O empréstimo do livro "Livro de Arquitetura de Software (Edição Revisada)", realizado em 18/11/2026 (com devolução prevista para 25/11/2026), está atrasado.
+Por favor, compareça à biblioteca para regularizar a devolução.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-07 22:43:45] PARA: bia <bia187santos@gmail.com> | ASSUNTO: Aviso de vencimento hoje: livro "Livro de Arquitetura de Software (Edição Revisada)"
+Olá, bia!
+
+O empréstimo do livro "Livro de Arquitetura de Software (Edição Revisada)", realizado em 07/12/2026, vence hoje (07/12/2026).
+Por favor, realize a devolução ou renovação na biblioteca.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-07 22:48:13] PARA: bia <bia187santos@gmail.com> | ASSUNTO: Aviso de vencimento: livro "Livro Ciclo Completo 73823"
+Olá, bia!
+
+O empréstimo do livro "Livro Ciclo Completo 73823", realizado em 07/12/2026, está para vencer em 2 dias (previsto para 09/12/2026).
+Por favor, devolva ou renove dentro do prazo.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-07 22:51:22] PARA: Aluno Teste Atualizado 7445 <aluno7445@teste.local> | ASSUNTO: Aviso de atraso: livro "Livro de Arquitetura de Software (Edição Revisada)"
+Olá, Aluno Teste Atualizado 7445!
+
+O empréstimo do livro "Livro de Arquitetura de Software (Edição Revisada)", realizado em 18/11/2026 (com devolução prevista para 25/11/2026), está atrasado.
+Por favor, compareça à biblioteca para regularizar a devolução.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-07 22:51:22] PARA: bia <bia187santos@gmail.com> | ASSUNTO: Aviso de vencimento hoje: livro "Livro de Arquitetura de Software (Edição Revisada)"
+Olá, bia!
+
+O empréstimo do livro "Livro de Arquitetura de Software (Edição Revisada)", realizado em 07/12/2026, vence hoje (07/12/2026).
+Por favor, realize a devolução ou renovação na biblioteca.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-07 22:51:22] PARA: bia <bia187santos@gmail.com> | ASSUNTO: Aviso de vencimento: livro "Livro Ciclo Completo 73823"
+Olá, bia!
+
+O empréstimo do livro "Livro Ciclo Completo 73823", realizado em 07/12/2026, está para vencer em 2 dias (previsto para 09/12/2026).
+Por favor, devolva ou renove dentro do prazo.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 17:40:51] PARA: giuberto <giuberto@etec.com> | ASSUNTO: Aviso de atraso: livro "sim"
+Olá, giuberto!
+
+O empréstimo do livro "sim", realizado em 24/11/2026 (com devolução prevista para 01/12/2026), está atrasado.
+Por favor, compareça à biblioteca para regularizar a devolução.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 17:40:51] PARA: julia <julia@etec.com> | ASSUNTO: Aviso de atraso: livro "ninguem liga"
+Olá, julia!
+
+O empréstimo do livro "ninguem liga", realizado em 24/11/2026 (com devolução prevista para 24/11/2026), está atrasado.
+Por favor, compareça à biblioteca para regularizar a devolução.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 17:43:49] PARA: joao <neveregreen1587@gmail.com> | ASSUNTO: Aviso de vencimento hoje: livro "qweqw"
+Olá, joao!
+
+O empréstimo do livro "qweqw", realizado em 08/12/2026, vence hoje (08/12/2026).
+Por favor, realize a devolução ou renovação na biblioteca.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 18:12:49] PARA: giuberto <giuberto@etec.com> | ASSUNTO: Aviso de atraso: livro "sim"
+Olá, giuberto!
+
+O empréstimo do livro "sim", realizado em 24/11/2026 (com devolução prevista para 01/12/2026), está atrasado.
+Por favor, compareça à biblioteca para regularizar a devolução.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 18:12:49] PARA: julia <julia@etec.com> | ASSUNTO: Aviso de atraso: livro "ninguem liga"
+Olá, julia!
+
+O empréstimo do livro "ninguem liga", realizado em 24/11/2026 (com devolução prevista para 24/11/2026), está atrasado.
+Por favor, compareça à biblioteca para regularizar a devolução.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 18:15:17] PARA: joao <neveregreen1587@gmail.com> | ASSUNTO: Aviso de vencimento hoje: livro "qaweqweqw"
+Olá, joao!
+
+O empréstimo do livro "qaweqweqw", realizado em 08/12/2026, vence hoje (08/12/2026).
+Por favor, realize a devolução ou renovação na biblioteca.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 18:22:23] PARA: giuberto <giuberto@etec.com> | ASSUNTO: Aviso de atraso: livro "sim"
+Olá, giuberto!
+
+O empréstimo do livro "sim", realizado em 24/11/2026 (com devolução prevista para 01/12/2026), está atrasado.
+Por favor, compareça à biblioteca para regularizar a devolução.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 18:22:23] PARA: julia <julia@etec.com> | ASSUNTO: Aviso de atraso: livro "ninguem liga"
+Olá, julia!
+
+O empréstimo do livro "ninguem liga", realizado em 24/11/2026 (com devolução prevista para 24/11/2026), está atrasado.
+Por favor, compareça à biblioteca para regularizar a devolução.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 18:22:23] PARA: joao <neveregreen1587@gmail.com> | ASSUNTO: Aviso de vencimento hoje: livro "qweqw"
+Olá, joao!
+
+O empréstimo do livro "qweqw", realizado em 08/12/2026, vence hoje (08/12/2026).
+Por favor, realize a devolução ou renovação na biblioteca.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 18:22:23] PARA: joao <neveregreen1587@gmail.com> | ASSUNTO: Aviso de vencimento hoje: livro "qaweqweqw"
+Olá, joao!
+
+O empréstimo do livro "qaweqweqw", realizado em 08/12/2026, vence hoje (08/12/2026).
+Por favor, realize a devolução ou renovação na biblioteca.
+
+Atenciosamente,
+Biblioteca ArquiBooks
+------------------------------------------------------------
+[2026-12-08 22:24:45] PARA: joao <neveregreen1587@gmail.com> | ASSUNTO: Teste direto ArquiBooks Brevo
+Teste de envio SMTP via Brevo.
+Data: 2026-12-08 22:24:45
+------------------------------------------------------------
